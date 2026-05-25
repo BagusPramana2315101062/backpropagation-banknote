@@ -1,0 +1,36 @@
+HASIL EVALUASI MODEL ANN BACKPROPAGATION
+============================================================
+
+Parameter Model:
+Arsitektur ANN       : 4-2-1
+Learning rate        : 0.5
+Threshold klasifikasi: 0.5
+
+Ringkasan Metrik:
+Akurasi   : 0.987654
+Precision : 0.973404
+Recall    : 1.000000
+F1-score  : 0.986523
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0     1.0000    0.9775    0.9886       222
+           1     0.9734    1.0000    0.9865       183
+
+    accuracy                         0.9877       405
+   macro avg     0.9867    0.9887    0.9876       405
+weighted avg     0.9880    0.9877    0.9877       405
+
+
+Contoh 10 Probabilitas Prediksi Pertama:
+Data ke-1: probabilitas=0.952798, prediksi=1, aktual=1
+Data ke-2: probabilitas=0.160462, prediksi=0, aktual=0
+Data ke-3: probabilitas=0.038522, prediksi=0, aktual=0
+Data ke-4: probabilitas=0.982269, prediksi=1, aktual=1
+Data ke-5: probabilitas=0.086418, prediksi=0, aktual=0
+Data ke-6: probabilitas=0.986026, prediksi=1, aktual=1
+Data ke-7: probabilitas=0.022181, prediksi=0, aktual=0
+Data ke-8: probabilitas=0.036825, prediksi=0, aktual=0
+Data ke-9: probabilitas=0.987816, prediksi=1, aktual=1
+Data ke-10: probabilitas=0.033572, prediksi=0, aktual=0

@@ -1,0 +1,5 @@
+feature,lower_bound,upper_bound,train_clipped_count,test_clipped_count
+variance,-8.609549999999999,9.79365,0,0
+skewness,-13.282200000000001,18.7958,5,2
+curtosis,-8.895375,10.275625,44,16
+entropy,-6.47566,4.523300000000001,24,10

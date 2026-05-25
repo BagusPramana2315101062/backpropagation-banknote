@@ -1,0 +1,41 @@
+LAPORAN PREPROCESSING DATASET BANKNOTE AUTHENTICATION
+============================================================
+
+Jumlah data awal                 : 1372
+Jumlah data setelah cleaning     : 1348
+Jumlah duplikasi dihapus         : 24
+Jumlah fitur                     : 4
+Kolom fitur                      : ['variance', 'skewness', 'curtosis', 'entropy']
+Kolom target                     : class
+
+Missing value setelah cleaning:
+variance    0
+skewness    0
+curtosis    0
+entropy     0
+class       0
+dtype: int64
+
+Distribusi kelas setelah cleaning:
+class
+0    738
+1    610
+Name: count, dtype: int64
+
+Ringkasan batas IQR dan outlier:
+    feature       q1  ...  outlier_iqr_train  outlier_zscore_train
+0  variance -1.70835  ...                  0                     0
+1  skewness -1.25295  ...                  5                     0
+2  curtosis -1.70625  ...                 44                    15
+3   entropy -2.35105  ...                 24                    13
+
+[4 rows x 8 columns]
+
+Ringkasan clipping:
+    feature  ...  test_clipped_count
+0  variance  ...                   0
+1  skewness  ...                   2
+2  curtosis  ...                  16
+3   entropy  ...                  10
+
+[4 rows x 5 columns]

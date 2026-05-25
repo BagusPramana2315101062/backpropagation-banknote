@@ -1,0 +1,21 @@
+RINGKASAN TRAINING ANN BACKPROPAGATION
+============================================================
+
+Parameter Training:
+Arsitektur ANN       : 4-2-1
+Learning rate        : 0.5
+Maksimum epoch       : 1000
+Target error         : 0.01
+Patience             : 30
+Min delta            : 1e-05
+Threshold klasifikasi: 0.5
+
+Hasil Training:
+Epoch berhenti       : 11
+Alasan berhenti      : Target error tercapai: train MSE <= 0.01
+Best validation MSE  : 0.005944
+Best validation acc  : 0.992958
+Akurasi data uji     : 0.987654
+
+Catatan:
+Early stopping memantau nilai MSE pada data validation. Data test tidak digunakan untuk menghentikan training agar evaluasi akhir tetap objektif.
